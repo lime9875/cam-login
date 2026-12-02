@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Face ID</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="https://unpkg.com/face-api.js@0.22.2/dist/face-api.min.js"></script>
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <main class="app">
+        <h1>Face ID</h1>
+        <div class="cam">
+            <video autoplay playsinline muted></video>
+        </div>
+        <p id="status" role="status" aria-live="polite">جاري التحميل...</p>
+        <div class="btns">
+            <button id="registerBtn" disabled>تسجيل وجه</button>
+            <button id="loginBtn" disabled>دخول بالوجه</button>
+            <button id="lockBtn" class="hide">قفل</button>
+        </div>
+        <button id="resetBtn" class="link hide">مسح بصمة الوجه المحفوظة</button>
+        <section id="secret" class="hide">
+            <h2>أهلاً بك</h2>
+            <p>لقد تم التعرف على وجهك بنجاح!</p>
+        </section>
+    </main>
+</body>
+</html>
